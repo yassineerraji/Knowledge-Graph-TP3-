@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Neo4j runtime data (do NOT commit)
+neo4j/data/
+neo4j/logs/
+neo4j/plugins/
+neo4j/conf/
